@@ -60,6 +60,9 @@
 
     <rect x="330" y="0" width="128" height="26" rx="6" fill="#161b22" stroke="#3fb950" stroke-opacity="0.6" />
     <text x="394" y="17" text-anchor="middle">BeautifulSoup</text>
+
+    <rect x="470" y="0" width="96" height="26" rx="6" fill="#161b22" stroke="#3fb950" stroke-opacity="0.6" />
+    <text x="518" y="17" text-anchor="middle">React.js</text>
   </g>
 
   <!-- Row 4: Tools & Workflow -->
