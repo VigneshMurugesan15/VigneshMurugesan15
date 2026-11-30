@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Vignesh Murugesan Profile Header">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+
+    <linearGradient id="shineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e6edf3" />
+      <stop offset="45%" stop-color="#e6edf3" />
+      <stop offset="50%" stop-color="#58a6ff" />
+      <stop offset="55%" stop-color="#a371f7" />
+      <stop offset="60%" stop-color="#e6edf3" />
+      <stop offset="100%" stop-color="#e6edf3" />
+      <animateTransform
+        attributeName="gradientTransform"
+        type="translate"
+        from="-1 0"
+        to="1 0"
+        dur="4.5s"
+        repeatCount="indefinite"
+      />
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="50%" stop-color="#a371f7" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="858" height="218" rx="16" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Subtle Grid Dots -->
+  <g fill="#30363d" opacity="0.45">
+    <circle cx="780" cy="36" r="2" /><circle cx="800" cy="36" r="2" /><circle cx="820" cy="36" r="2" />
+    <circle cx="780" cy="56" r="2" /><circle cx="800" cy="56" r="2" /><circle cx="820" cy="56" r="2" />
+    <circle cx="780" cy="76" r="2" /><circle cx="800" cy="76" r="2" /><circle cx="820" cy="76" r="2" />
+  </g>
+
+  <!-- Status Pill -->
+  <g transform="translate(36, 32)">
+    <rect width="212" height="26" rx="13" fill="#1f2937" stroke="#30363d" />
+    <circle cx="16" cy="13" r="4.5" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="29" y="17" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" font-weight="600">
+      Building AI Agents &amp; Tools
+    </text>
+  </g>
+
+  <!-- Name with Animated Shine -->
+  <text x="36" y="106" fill="url(#shineGrad)" font-family="Segoe UI, Ubuntu, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+    Vignesh Murugesan
+  </text>
+
+  <!-- Subtitle -->
+  <text x="36" y="138" fill="#8b949e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="500">
+    AI Engineering • Autonomous Agents • Python &amp; Tool-Use Systems
+  </text>
+
+  <!-- Animated Divider Line -->
+  <rect x="36" y="158" width="788" height="2" rx="1" fill="url(#accentLine)" opacity="0.75">
+    <animate attributeName="width" from="0" to="788" dur="1.2s" fill="freeze" />
+  </rect>
+
+  <!-- Bottom Tags -->
+  <g transform="translate(36, 176)" font-family="Consolas, monospace" font-size="12" fill="#c9d1d9">
+    <rect x="0" y="0" width="94" height="24" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="47" y="16" text-anchor="middle">Python</text>
+
+    <rect x="106" y="0" width="112" height="24" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="162" y="16" text-anchor="middle">Gemini API</text>
+
+    <rect x="230" y="0" width="110" height="24" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="285" y="16" text-anchor="middle">AI Agents</text>
+
+    <rect x="352" y="0" width="106" height="24" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="405" y="16" text-anchor="middle">Pydantic</text>
+  </g>
+</svg>
