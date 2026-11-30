@@ -11,6 +11,12 @@
 <br />
 
 <div align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
   <img src="./assets/stats.svg" alt="GitHub Stats" width="100%" />
 </div>
 
