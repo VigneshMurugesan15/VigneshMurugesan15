@@ -19,6 +19,10 @@
     <rect x="190" y="0" width="110" height="26" rx="6" fill="#161b22" stroke="#30363d" />
     <text x="245" y="17" text-anchor="middle">JavaScript</text>
 
+    
+    <rect x="312" y="0" width="106" height="26" rx="6" fill="#161b22" stroke="#30363d" />
+    <text x="365" y="17" text-anchor="middle">React Js</text>
+
     <rect x="312" y="0" width="106" height="26" rx="6" fill="#161b22" stroke="#30363d" />
     <text x="365" y="17" text-anchor="middle">HTML / CSS</text>
   </g>
